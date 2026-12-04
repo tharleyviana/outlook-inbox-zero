@@ -1,0 +1,18 @@
+{
+  "action": "00 - Ação",
+  "finance": "01 - Finanças",
+  "bills": "01A - Cobranças, Contas & Dívidas",
+  "career": "02 - Trabalho & Carreira",
+  "travel": "03 - Viagens",
+  "orders": "04 - Compras & Pedidos",
+  "government": "05 - Governo & Documentos",
+  "marketing": "06 - Assinaturas & Marketing",
+  "personal": "07 - Pessoal",
+  "review": "08 - Revisar & Classificar",
+  "github": "Github",
+  "immigration": "Immigration Documents",
+  "payslip": "Payslip",
+  "eutr": "EUTR",
+  "ireland": "Irlanda",
+  "job_application": "Job Application"
+}
